@@ -321,3 +321,5 @@ ul,ol{margin:0;padding:0;list-style:none}
 /* final board render in featured work */
 .feature-media.render{padding:clamp(20px,4vw,40px);background:radial-gradient(120% 90% at 50% 40%,#1c1d22 0%,#121316 70%);display:flex;align-items:center}
 .feature-media.render img{filter:drop-shadow(0 24px 30px rgba(0,0,0,.55))}
+
+.nw{white-space:nowrap}
