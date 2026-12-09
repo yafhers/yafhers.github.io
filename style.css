@@ -323,3 +323,32 @@ ul,ol{margin:0;padding:0;list-style:none}
 .feature-media.render img{filter:drop-shadow(0 24px 30px rgba(0,0,0,.55))}
 
 .nw{white-space:nowrap}
+
+/* contact form */
+.cform{margin-top:28px;max-width:36rem;display:grid;gap:14px}
+.cform .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cform label{display:grid;gap:7px;min-width:0}
+.cform label>span{font:500 .78rem/1 var(--mono);color:var(--text-3);letter-spacing:.02em}
+.cform input:not([type=hidden]):not(.hp),.cform textarea{width:100%;background:var(--surface-2);border:1px solid var(--line-2);border-radius:10px;padding:12px 14px;color:var(--text);font:400 1rem/1.4 var(--sans);transition:border-color .2s,box-shadow .2s}
+.cform textarea{resize:vertical;min-height:112px}
+.cform input:focus,.cform textarea:focus{outline:none;border-color:var(--silver);box-shadow:0 0 0 3px rgba(212,212,216,.14)}
+.cform .hp{display:none}
+.frow{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.frow .btn[disabled]{opacity:.6;cursor:progress}
+.fstatus{margin:0;font-size:.95rem;color:var(--text-2);min-height:1.4em}
+.fstatus.ok{color:var(--pcb)}
+.fstatus.err{color:var(--amber)}
+.contact-copy>p.alt{margin-top:20px;font-size:.98rem;max-width:none}
+.contact .alt .mail{margin:0;font:inherit;letter-spacing:0;color:var(--text);border-bottom:1px solid var(--line-2);padding-bottom:2px}
+.contact .alt .mail:hover{border-color:var(--text)}
+.contact .alt a:not(.mail){color:var(--text-2);transition:color .2s}
+.contact .alt a:not(.mail):hover{color:var(--text)}
+.alt .sep{margin:0 .6em;color:var(--text-3)}
+@media (max-width:520px){.cform .row2{grid-template-columns:1fr}}
+/* nav highlight and back to top */
+.nav a.on{color:var(--text);background:rgba(255,255,255,.06)}
+.totop{position:fixed;right:16px;bottom:16px;z-index:40;width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:var(--surface-2);border:1px solid var(--line-2);color:var(--text);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .25s,transform .3s var(--ease),visibility .25s,border-color .2s}
+.totop.show{opacity:1;visibility:visible;transform:none}
+.totop:hover{border-color:rgba(255,255,255,.32)}
+.totop svg{width:18px;height:18px}
+@media (prefers-reduced-motion:reduce){.totop{transition:none}}

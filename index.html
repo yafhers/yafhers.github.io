@@ -22,7 +22,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/ibm-plex-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 <script>try{var l=localStorage.getItem('lang')||((navigator.language||'en').toLowerCase().indexOf('es')===0?'es':'en');document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l}catch(e){}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Yafhers Mendoza","jobTitle":"Electronic Engineer","url":"https://yafhers.github.io/","email":"mailto:yafhers.mendoza@gmail.com","image":"https://yafhers.github.io/assets/og.png","address":{"@type":"PostalAddress","addressLocality":"Lima","addressCountry":"PE"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Universidad Nacional de Ingeniería"},"knowsAbout":["FPGA design","VHDL","Zynq-7000","PetaLinux","PCB design","Altium Designer","Embedded systems","IoT"],"sameAs":["https://github.com/yafhers","https://www.linkedin.com/in/yafhers/"]}
@@ -323,12 +323,19 @@
       <div class="contact-copy">
         <h2><span lang="en">Let’s make your idea real</span><span lang="es">Hagamos realidad tu idea</span></h2>
         <p><span lang="en">Tell me what you have in mind: a board, an FPGA design, an IoT device or just a rough idea. I’ll reply with my questions and a first plan.</span><span lang="es">Cuéntame qué tienes en mente: una tarjeta, un diseño en FPGA, un dispositivo IoT o solo una idea suelta. Te respondo con mis preguntas y un primer plan.</span></p>
-        <a class="mail" href="mailto:yafhers.mendoza@gmail.com">yafhers.mendoza@gmail.com</a>
-        <div class="cta">
-          <a class="btn btn-light" href="mailto:yafhers.mendoza@gmail.com"><span lang="en">Write to me</span><span lang="es">Escríbeme</span></a>
-          <a class="btn btn-ghost" href="https://www.linkedin.com/in/yafhers/">LinkedIn</a>
-          <a class="btn btn-ghost" href="https://github.com/yafhers">GitHub</a>
-        </div>
+        <form class="cform" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="de5793a8-1a88-4ce9-908c-14f1b5b316f8">
+          <input type="hidden" name="subject" value="New message from yafhers.github.io">
+          <input type="hidden" name="from_name" value="yafhers.github.io">
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+          <div class="row2">
+            <label><span><span lang="en">Name</span><span lang="es">Nombre</span></span><input name="name" type="text" required autocomplete="name" maxlength="80"></label>
+            <label><span><span lang="en">Email</span><span lang="es">Correo</span></span><input name="email" type="email" required autocomplete="email" maxlength="120"></label>
+          </div>
+          <label><span><span lang="en">Message</span><span lang="es">Mensaje</span></span><textarea name="message" rows="4" required maxlength="3000"></textarea></label>
+          <div class="frow"><button class="btn btn-light" type="submit"><span lang="en">Send message</span><span lang="es">Enviar mensaje</span></button><p class="fstatus" role="status" aria-live="polite"></p></div>
+        </form>
+        <p class="alt"><span lang="en">Or write to</span><span lang="es">O escríbeme a</span> <a class="mail" href="mailto:yafhers.mendoza@gmail.com">yafhers.mendoza@gmail.com</a><span class="sep" aria-hidden="true">·</span><a href="https://www.linkedin.com/in/yafhers/">LinkedIn</a><span class="sep" aria-hidden="true">·</span><a href="https://github.com/yafhers">GitHub</a></p>
       </div>
       <div class="contact-art" aria-hidden="true">
         <svg viewBox="0 0 420 360">
@@ -362,6 +369,7 @@
     <p class="copy">© <span id="y">2026</span> Yafhers Mendoza</p>
   </div>
 </footer>
-<script src="script.js?v=3" defer></script>
+<a class="totop" href="#"><span class="sr"><span lang="en">Back to top</span><span lang="es">Volver arriba</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+<script src="script.js?v=4" defer></script>
 </body>
 </html>
