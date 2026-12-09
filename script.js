@@ -4,8 +4,8 @@
   /* language */
   var langButtons = document.querySelectorAll('.lang button');
   var titles = {
-    en: 'Yafhers Mendoza | Electronic Engineer: FPGA, PCB Design, Embedded Systems',
-    es: 'Yafhers Mendoza | Ingeniero electrónico: FPGA, diseño de PCB, sistemas embebidos'
+    en: 'Yafhers Mendoza',
+    es: 'Yafhers Mendoza'
   };
   function setLang(lang) {
     if (lang !== 'es') lang = 'en';

@@ -317,3 +317,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 @media (max-width:600px){.xp-logo img{height:22px;max-width:70px}.l-ico img,.l-uni img{height:36px}.l-capsula img{height:28px}}
 .l-labsticc img{height:38px;max-width:92px}
 .l-mmj img{height:34px;max-width:92px}
+
+/* final board render in featured work */
+.feature-media.render{padding:clamp(20px,4vw,40px);background:radial-gradient(120% 90% at 50% 40%,#1c1d22 0%,#121316 70%);display:flex;align-items:center}
+.feature-media.render img{filter:drop-shadow(0 24px 30px rgba(0,0,0,.55))}
