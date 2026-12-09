@@ -259,3 +259,61 @@ ul,ol{margin:0;padding:0;list-style:none}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
   .traces .tf{display:none}
 }
+
+/* experience logos */
+.xp-head{display:flex;gap:18px;align-items:flex-start}
+.xp-logo{flex:none;display:grid;place-items:center;width:64px;height:64px;border-radius:14px;background:var(--surface-2);border:1px solid var(--line);overflow:hidden}
+.xp-logo img{max-width:76%;max-height:62%;width:auto;height:auto;object-fit:contain}
+.xp-logo.wide img{max-width:84%}
+.xp-logo.mono{font:600 .82rem/1 var(--mono);letter-spacing:.04em;color:var(--text-2)}
+.xp-logo.light{background:#f4f4f5}
+
+/* process: color and motion */
+.steps-wrap{position:relative}
+.track{position:absolute;left:0;right:0;top:-1px;height:2px;overflow:hidden;border-radius:2px}
+.track i{position:absolute;inset:0;background:linear-gradient(90deg,var(--fpga),var(--pcb),var(--emb),var(--amber));transform-origin:left;transform:scaleX(0);animation:fill 8s var(--ease) infinite}
+@keyframes fill{0%{transform:scaleX(0);opacity:1}55%{transform:scaleX(1);opacity:1}85%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+.steps{border-top-color:var(--line)}
+.st1{--c:var(--fpga)}.st2{--c:var(--pcb)}.st3{--c:var(--emb)}.st4{--c:var(--amber)}
+.steps li.st::before{background:var(--c);box-shadow:0 0 0 0 var(--c);animation:node 8s var(--ease) infinite}
+.st1::before{animation-delay:0s!important}.st2::before{animation-delay:1.3s!important}.st3::before{animation-delay:2.6s!important}.st4::before{animation-delay:3.9s!important}
+@keyframes node{0%,100%{transform:scale(1);box-shadow:0 0 0 0 transparent}6%{transform:scale(1.6);box-shadow:0 0 0 6px color-mix(in srgb,var(--c) 22%,transparent)}16%{transform:scale(1);box-shadow:0 0 0 0 transparent}}
+.steps .n{color:var(--c)}
+.steps li{transition:background-color .3s}
+.steps li h3{transition:color .3s}
+.steps li:hover h3{color:var(--c)}
+
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:center}
+.contact::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,var(--fpga),var(--pcb),var(--emb));opacity:.85}
+.contact-copy{position:relative}
+.contact-art{position:relative;width:100%;max-width:420px;justify-self:end}
+.contact-art svg{display:block;width:100%;height:auto;overflow:visible}
+.contact-art .w{stroke:rgba(255,255,255,.1)}
+.contact-art .f{stroke-dasharray:4 16;animation:flow 3.2s linear infinite}
+.contact-art .f1{stroke:var(--fpga)}.contact-art .f2{stroke:var(--pcb);animation-delay:-.8s}.contact-art .f3{stroke:var(--emb);animation-delay:-1.6s}.contact-art .f4{stroke:var(--amber);animation-delay:-2.4s}
+.contact-art .pad rect{fill:var(--surface-2);stroke:var(--c);stroke-width:1.5}
+.contact-art .pad text{font:500 12px var(--mono);fill:var(--text);text-anchor:middle}
+.contact-art .p1{--c:var(--fpga)}.contact-art .p2{--c:var(--pcb)}.contact-art .p3{--c:var(--emb)}.contact-art .p4{--c:var(--amber)}
+.contact-art .chip>rect{fill:#0d0d10;stroke:rgba(255,255,255,.35);stroke-width:1.5}
+.contact-art .pins path{stroke:rgba(255,255,255,.35);stroke-width:2.5;stroke-linecap:round}
+.contact-art .chip{color:var(--text);animation:chipPulse 3.2s ease-in-out infinite}
+@keyframes chipPulse{0%,100%{opacity:.88}50%{opacity:1}}
+.contact .mail{font-size:clamp(1.3rem,3vw,2.1rem)}
+@media (max-width:920px){.contact{grid-template-columns:1fr}.contact-art{justify-self:center;max-width:340px;margin-top:8px}}
+@media (max-width:600px){.xp-logo{width:52px;height:52px;border-radius:12px}.track{display:none}}
+@media (prefers-reduced-motion:reduce){.track i{transform:scaleX(1)}.contact-art .f{display:none}}
+.contact-copy>p{margin-top:22px;max-width:34rem;color:var(--text-2);font-size:1.1rem;text-wrap:pretty}
+.contact h2{max-width:12ch}
+.xp-logo{width:88px}
+.contact-art{max-width:460px}
+.xp-logo{width:112px;height:64px}
+.xp-logo img{max-width:78%;max-height:58%;opacity:.92}
+.l-ico img,.l-uni img{max-height:70%}
+@media (max-width:600px){.xp-logo{width:92px;height:54px}}
+.xp-logo img{height:28px;width:auto;max-width:84px;max-height:none;object-fit:contain}
+.l-ico img,.l-uni img{height:44px}
+.l-capsula img{height:40px;max-width:92px}
+@media (max-width:600px){.xp-logo img{height:22px;max-width:70px}.l-ico img,.l-uni img{height:36px}.l-capsula img{height:28px}}
+.l-labsticc img{height:38px;max-width:92px}
+.l-mmj img{height:34px;max-width:92px}
