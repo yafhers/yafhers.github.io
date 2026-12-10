@@ -379,3 +379,6 @@ div.card-link{cursor:default}
 @media (max-width:1080px) and (min-width:921px){.brand span{display:none}}
 .award{border-top:2px solid var(--amber)}
 .aw-body{padding:24px 22px 24px}
+.frow .btn-ghost svg{width:18px;height:18px}
+.contact .alt a.ln{display:inline-flex;align-items:center;gap:6px;vertical-align:middle}
+.contact .alt a.ln svg{width:15px;height:15px;flex:none}
